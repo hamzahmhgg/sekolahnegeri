@@ -1,70 +1,49 @@
-<!-- Halaman "Semua Berita": tempel ke bagian "Isi HTML daftar berita di sini" -->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Semua Berita - SMA Negeri Ngawi Selatan</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@700&family=Plus+Jakarta+Sans:wght@400;700&display=swap" rel="stylesheet">
 <style>
-  .sb {
-    /* GANTI warna di sini supaya sama dengan web utama */
-    --utama: #1d4e89;
-    --latar-kartu: #ffffff;
-    --teks: #1f2933;
-    --garis: #d9e0e8;
-    --sudut: 12px;
-    max-width: 960px; margin: 0 auto; padding: 16px;
-    color: var(--teks); font-family: inherit; line-height: 1.6; text-align: left;
-  }
-  .sb h2 { margin: 0; color: var(--utama); }
-  .sb > p { margin: 4px 0 16px; }
-  .sb input { position: absolute; opacity: 0; }
-  .sb label {
-    display: inline-block; margin: 0 6px 8px 0; padding: 6px 14px;
-    border: 1px solid var(--utama); border-radius: 999px;
-    color: var(--utama); cursor: pointer;
-  }
-  .sb input:checked + label { background: var(--utama); color: #fff; }
-  .sb input:focus-visible + label { outline: 3px solid var(--utama); outline-offset: 2px; }
-  .sb-daftar {
-    display: grid; gap: 16px; margin-top: 12px;
-    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-  }
-  .sb article {
-    background: var(--latar-kartu); border: 1px solid var(--garis);
-    border-top: 4px solid var(--utama); border-radius: var(--sudut); padding: 16px;
-  }
-  .sb article small { color: var(--utama); font-weight: 600; }
-  .sb article h3 { margin: 6px 0; font-size: 1.1rem; line-height: 1.35; }
-  .sb article p { margin: 0; }
-  #sb-akademik:checked ~ .sb-daftar article:not(.akademik),
-  #sb-kegiatan:checked ~ .sb-daftar article:not(.kegiatan),
-  #sb-sejarah:checked ~ .sb-daftar article:not(.sejarah) { display: none; }
+*{box-sizing:border-box;margin:0}
+body{font-family:"Plus Jakarta Sans",system-ui,sans-serif;background:#e4eefb;color:#14213d;line-height:1.5}
+h1,h2{font-family:Lora,Georgia,serif;line-height:1.25}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+header{background:#0f2f6b;color:#fff;padding:20px 0}
+header a{color:#fff;display:inline-block;margin-bottom:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;padding:24px 16px}
+.kartu{background:#fff;border:1px solid #d3deef;padding:12px}
+.foto{height:150px;margin-bottom:12px;background:linear-gradient(135deg,#9db8e4,#5f86c9)}
+.tag{background:#fff4dc;color:#6b4a00;font-weight:700;font-size:13px;padding:3px 10px}
+.kartu h2{font-size:18px;margin:8px 0}
+.kartu small{color:#5b6b85}
 </style>
+</head>
+<body>
 
-<section class="sb">
-  <h2>Semua Berita</h2>
-  <p>Publikasi dan informasi terbaru dari sekolah.</p>
-
-  <input type="radio" name="sb-filter" id="sb-semua" checked><label for="sb-semua">Semua</label>
-  <input type="radio" name="sb-filter" id="sb-akademik"><label for="sb-akademik">Akademik</label>
-  <input type="radio" name="sb-filter" id="sb-kegiatan"><label for="sb-kegiatan">Kegiatan Siswa</label>
-  <input type="radio" name="sb-filter" id="sb-sejarah"><label for="sb-sejarah">Sejarah</label>
-
-  <div class="sb-daftar">
-    <article class="akademik">
-      <small>Akademik</small>
-      <h3>Pembelajaran Berbasis Projek Menguatkan Kolaborasi</h3>
-      <p>Isi ringkasan berita pertama di sini.</p>
-    </article>
-    <article class="kegiatan">
-      <small>Kegiatan Siswa</small>
-      <h3>Pameran Karya Siswa Merangkum Belajar Satu Semester</h3>
-      <p>Isi ringkasan berita kedua di sini.</p>
-    </article>
-    <article class="kegiatan">
-      <small>Kegiatan Siswa</small>
-      <h3>Gerakan Literasi Pagi Menghidupkan Budaya Baca</h3>
-      <p>Isi ringkasan berita ketiga di sini.</p>
-    </article>
-    <article class="sejarah">
-      <small>Sejarah</small>
-      <h3>Tiga Sosok Mengguncang Kekuatan Kekaisaran Suki</h3>
-      <p>Sejarah Kekaisaran, 3 Orang Pengusir Suki</p>
-    </article>
+<header>
+  <div class="wrap">
+    <a href="index.html">‹ Kembali ke beranda</a>
+    <h1>Semua Berita</h1>
   </div>
-</section>
+</header>
+
+<main class="wrap grid" id="daftar"></main>
+
+<script>
+  // Tambah berita di sini: label, judul, tanggal
+  const dataBerita = [
+    ["Sejarah","3 Kaisar Ngawi Berhasil Pukul Mundur Prajurit Suki","20 Desember 2026"],
+    ["Kegiatan Siswa","Gerakan Literasi Pagi Menghidupkan Budaya Baca","20 Mei 2026"],
+    ["Akademik","Pembelajaran Berbasis Projek Menguatkan Kolaborasi","18 Mei 2026"],
+    ["Kegiatan Siswa","Pameran Karya Siswa Merangkum Belajar Satu Semester","16 Mei 2026"],
+    ["Layanan Sekolah","Ruang Perpustakaan Jadi Titik Temu Belajar","14 Mei 2026"],
+    ["Berita Sekolah","Workshop Guru Membahas Asesmen yang Lebih Informatif","12 Mei 2026"]
+  ];
+
+  document.getElementById("daftar").innerHTML = dataBerita.map(([tag,judul,tgl]) =>
+    `<article class="kartu"><div class="foto"></div><span class="tag">${tag}</span><h2>${judul}</h2><small>${tgl}</small></article>`).join("");
+</script>
+</body>
+</html>

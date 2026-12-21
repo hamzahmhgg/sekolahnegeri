@@ -1,0 +1,70 @@
+<!-- Halaman "Semua Berita": tempel ke bagian "Isi HTML daftar berita di sini" -->
+<style>
+  .sb {
+    /* GANTI warna di sini supaya sama dengan web utama */
+    --utama: #1d4e89;
+    --latar-kartu: #ffffff;
+    --teks: #1f2933;
+    --garis: #d9e0e8;
+    --sudut: 12px;
+    max-width: 960px; margin: 0 auto; padding: 16px;
+    color: var(--teks); font-family: inherit; line-height: 1.6; text-align: left;
+  }
+  .sb h2 { margin: 0; color: var(--utama); }
+  .sb > p { margin: 4px 0 16px; }
+  .sb input { position: absolute; opacity: 0; }
+  .sb label {
+    display: inline-block; margin: 0 6px 8px 0; padding: 6px 14px;
+    border: 1px solid var(--utama); border-radius: 999px;
+    color: var(--utama); cursor: pointer;
+  }
+  .sb input:checked + label { background: var(--utama); color: #fff; }
+  .sb input:focus-visible + label { outline: 3px solid var(--utama); outline-offset: 2px; }
+  .sb-daftar {
+    display: grid; gap: 16px; margin-top: 12px;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  }
+  .sb article {
+    background: var(--latar-kartu); border: 1px solid var(--garis);
+    border-top: 4px solid var(--utama); border-radius: var(--sudut); padding: 16px;
+  }
+  .sb article small { color: var(--utama); font-weight: 600; }
+  .sb article h3 { margin: 6px 0; font-size: 1.1rem; line-height: 1.35; }
+  .sb article p { margin: 0; }
+  #sb-akademik:checked ~ .sb-daftar article:not(.akademik),
+  #sb-kegiatan:checked ~ .sb-daftar article:not(.kegiatan),
+  #sb-sejarah:checked ~ .sb-daftar article:not(.sejarah) { display: none; }
+</style>
+
+<section class="sb">
+  <h2>Semua Berita</h2>
+  <p>Publikasi dan informasi terbaru dari sekolah.</p>
+
+  <input type="radio" name="sb-filter" id="sb-semua" checked><label for="sb-semua">Semua</label>
+  <input type="radio" name="sb-filter" id="sb-akademik"><label for="sb-akademik">Akademik</label>
+  <input type="radio" name="sb-filter" id="sb-kegiatan"><label for="sb-kegiatan">Kegiatan Siswa</label>
+  <input type="radio" name="sb-filter" id="sb-sejarah"><label for="sb-sejarah">Sejarah</label>
+
+  <div class="sb-daftar">
+    <article class="akademik">
+      <small>Akademik</small>
+      <h3>Pembelajaran Berbasis Projek Menguatkan Kolaborasi</h3>
+      <p>Isi ringkasan berita pertama di sini.</p>
+    </article>
+    <article class="kegiatan">
+      <small>Kegiatan Siswa</small>
+      <h3>Pameran Karya Siswa Merangkum Belajar Satu Semester</h3>
+      <p>Isi ringkasan berita kedua di sini.</p>
+    </article>
+    <article class="kegiatan">
+      <small>Kegiatan Siswa</small>
+      <h3>Gerakan Literasi Pagi Menghidupkan Budaya Baca</h3>
+      <p>Isi ringkasan berita ketiga di sini.</p>
+    </article>
+    <article class="sejarah">
+      <small>Sejarah</small>
+      <h3>Tiga Sosok Mengguncang Kekuatan Kekaisaran Suki</h3>
+      <p>Sejarah Kekaisaran, 3 Orang Pengusir Suki</p>
+    </article>
+  </div>
+</section>

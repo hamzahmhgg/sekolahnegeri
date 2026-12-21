@@ -23,7 +23,7 @@ h1,h2,h3{font-family:var(--serif);line-height:1.25}
 header{background:var(--biru-tua);color:#fff;position:sticky;top:0;z-index:20}
 .bar{display:flex;align-items:center;justify-content:space-between;height:64px}
 .brand{display:flex;align-items:center;gap:12px;font-weight:700}
-.logo{width:40px;height:40px;border-radius:10px;background:var(--krem);color:var(--biru-tua);display:grid;place-items:center;font-family:var(--serif);font-weight:700}
+.logo{width:40px;height:40px;background:var(--krem);color:var(--biru-tua);display:grid;place-items:center}
 .hamburger{background:#ffffff1f;border:1px solid #ffffff40;color:#fff;border-radius:10px;padding:8px 12px}
 nav{display:none;background:var(--biru);padding:8px 16px 16px}
 nav.buka{display:block}
@@ -37,17 +37,17 @@ nav button{display:block;width:100%;text-align:left;background:none;color:#fff;p
 .judul{display:flex;align-items:end;justify-content:space-between;gap:12px;border-bottom:1px solid var(--garis);padding:28px 0 12px;margin-bottom:18px}
 .judul p{color:var(--abu);font-size:14px}
 .judul h2{font-size:26px}
-.btn-garis{background:#fff;border:1px solid var(--biru);color:var(--biru);border-radius:10px;padding:8px 14px;font-weight:700;white-space:nowrap}
+.btn-garis{background:#fff;border:1px solid var(--biru);color:var(--biru);padding:8px 14px;font-weight:700;white-space:nowrap}
 
 /* Sorotan */
-.slider{position:relative;border-radius:18px;overflow:hidden;min-height:300px;color:#fff}
+.slider{position:relative;overflow:hidden;min-height:300px;color:#fff}
 .slide{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:end;padding:24px;opacity:0;transition:opacity .5s}
 .slide.aktif{opacity:1}
 .slide:nth-child(1){background:linear-gradient(rgba(0,0,0,.4),rgba(0,0,0,.7)),url("rusdimax.jpg") center/cover}
 .slide:nth-child(2){background:linear-gradient(rgba(0,0,0,.4),rgba(0,0,0,.7)),url("rusdi.png") center/cover}
 .slide:nth-child(3){background:linear-gradient(rgba(0,0,0,.4),rgba(0,0,0,.7)),url("ambatukam.jpeg") center/cover}
-  .slide:nth-child(4){background:linear-gradient(rgba(0,0,0,.4),rgba(0,0,0,.7)),url("kaisar.jpeg") center/cover}
-.tag{align-self:start;background:var(--krem);color:#6b4a00;font-weight:700;font-size:13px;border-radius:20px;padding:4px 12px;margin-bottom:10px}
+.slide:nth-child(4){background:linear-gradient(rgba(0,0,0,.4),rgba(0,0,0,.7)),url("kaisar.jpeg") center/cover}
+.tag{align-self:start;background:var(--krem);color:#6b4a00;font-weight:700;font-size:13px;padding:4px 12px;margin-bottom:10px}
 .slide h3{font-size:24px;margin-bottom:6px}
 .titik{position:absolute;top:14px;right:14px;display:flex;gap:8px}
 .titik button{width:12px;height:12px;border-radius:50%;background:#ffffff80;padding:0}
@@ -56,8 +56,8 @@ nav button{display:block;width:100%;text-align:left;background:none;color:#fff;p
 /* Kartu geser */
 .geser{position:relative}
 .baris{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 12px;scrollbar-width:thin}
-.kartu{flex:0 0 min(280px,78%);scroll-snap-align:start;background:#fff;border:1px solid var(--garis);border-radius:16px;padding:12px;text-align:left}
-.foto{height:150px;border-radius:12px;margin-bottom:12px;background:linear-gradient(135deg,#9db8e4,#5f86c9)}
+.kartu{flex:0 0 min(280px,78%);scroll-snap-align:start;background:#fff;border:1px solid var(--garis);padding:12px;text-align:left}
+.foto{height:150px;margin-bottom:12px;background:linear-gradient(135deg,#9db8e4,#5f86c9)}
 .kartu:nth-child(2n) .foto{background:linear-gradient(135deg,#d8b9e6,#8c6cb8)}
 .kartu:nth-child(3n) .foto{background:linear-gradient(135deg,#a9ddd2,#4f9c93)}
 .kartu h3{font-size:17px;margin-bottom:6px}
@@ -66,29 +66,29 @@ nav button{display:block;width:100%;text-align:left;background:none;color:#fff;p
 .panah.kiri{left:-6px}.panah.kanan{right:-6px}
 
 /* Banner PPDB */
-.banner{display:block;width:100%;margin-top:28px;border-radius:18px;padding:28px 24px;text-align:left;background:linear-gradient(100deg,#fff 40%,#dbe7fa);border:1px solid var(--garis)}
+.banner{display:block;width:100%;margin-top:28px;padding:28px 24px;text-align:left;background:linear-gradient(100deg,#fff 40%,#dbe7fa);border:1px solid var(--garis)}
 .banner b{display:block;font-family:var(--serif);font-size:clamp(28px,6vw,46px);line-height:1.1;color:var(--biru-tua)}
 .banner b em{font-style:normal;color:#d99a00}
 .banner p{margin-top:10px;color:var(--abu)}
 
 /* Layanan cepat */
-.layanan{margin-top:28px;background:linear-gradient(160deg,var(--biru-tua),var(--biru));color:#fff;border-radius:18px;padding:24px}
+.layanan{margin-top:28px;background:linear-gradient(160deg,var(--biru-tua),var(--biru));color:#fff;padding:24px}
 .layanan p{opacity:.85;margin:4px 0 16px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
-.grid button{background:#ffffff1c;border:1px solid #ffffff40;border-radius:12px;padding:20px 10px;font-weight:700;color:#fff}
+.grid button{background:#ffffff1c;border:1px solid #ffffff40;padding:20px 10px;font-weight:700;color:#fff}
 .grid button:hover{background:#ffffff33}
 
 /* Statistik & daftar */
 .stat{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:16px}
-.stat div{background:#fff;border:1px solid var(--garis);border-radius:12px;padding:14px}
+.stat div{background:#fff;border:1px solid var(--garis);padding:14px}
 .stat span{color:var(--abu);font-size:14px}
 .stat b{display:block;font-family:var(--serif);font-size:30px}
 .dua{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
-.box{background:#fff;border:1px solid var(--garis);border-radius:16px;padding:16px}
+.box{background:#fff;border:1px solid var(--garis);padding:16px}
 .box header{all:unset;display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
 .orang{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;text-align:center;font-size:14px}
 .orang small{display:block;color:var(--abu)}
-.avatar{width:56px;height:56px;border-radius:14px;margin:0 auto 6px;display:grid;place-items:center;color:#fff;font-weight:700;background:var(--biru)}
+.avatar{width:56px;height:56px;margin:0 auto 6px;display:grid;place-items:center;color:#fff;font-weight:700;background:var(--biru)}
 .link{background:none;color:var(--biru);font-weight:700;font-size:14px}
 
 /* Sambutan */
@@ -98,21 +98,20 @@ nav button{display:block;width:100%;text-align:left;background:none;color:#fff;p
 footer{margin-top:40px;background:var(--biru-tua);color:#cfdcf5;padding:24px 0;text-align:center;font-size:14px}
 
 /* Jendela saat tombol diklik */
-dialog{border:0;border-radius:18px;max-width:640px;width:calc(100% - 32px);padding:0;box-shadow:0 20px 60px #0006}
+dialog{border:0;max-width:640px;width:calc(100% - 32px);margin:auto;padding:0;box-shadow:0 20px 60px #0006}
 dialog::backdrop{background:#0a1a3acc}
 .modal-kepala{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--garis)}
 .modal-kepala button{background:var(--biru-muda);border-radius:10px;padding:6px 12px;font-weight:700}
 #modal-isi{padding:20px;min-height:160px}
 .kosong{color:var(--abu);font-style:italic}
 #panels{display:none}
-  .slider,.kartu,.foto,.banner,.layanan,.grid button,.stat div,.box,.btn-garis,.avatar,.tag,dialog{border-radius:0}
 </style>
 </head>
 <body>
 
 <header>
   <div class="wrap bar">
-    <div class="brand"><div class="logo" id="inisial"><img src="sajati.png" width="40" alt="Logo"></div><span id="nama-sekolah">SMA NEGERI NGAWI SELATAN</span></div>
+    <div class="brand"><div class="logo"><img src="sajati.png" width="40" alt="Logo"></div><span id="nama-sekolah">SMA NEGERI NGAWI SELATAN</span></div>
     <button class="hamburger" id="btn-menu" aria-expanded="false" aria-label="Buka menu">Menu</button>
   </div>
   <nav id="menu">
@@ -123,7 +122,7 @@ dialog::backdrop{background:#0a1a3acc}
     <button data-panel="kontak">Kontak</button>
   </nav>
   <div class="ticker"><span>Selamat datang di website sekolah kami! Pendaftaran siswa baru dibuka mulai 1 Januari.</span></div>
-  </header>
+</header>
 
 <main class="wrap">
 
@@ -132,15 +131,17 @@ dialog::backdrop{background:#0a1a3acc}
     <div class="slide aktif"><span class="tag">Akademik</span><h3>Pembelajaran Berbasis Projek Menguatkan Kolaborasi</h3><p>Isi ringkasan berita pertama di sini.</p></div>
     <div class="slide"><span class="tag">Kegiatan Siswa</span><h3>Pameran Karya Siswa Merangkum Belajar Satu Semester</h3><p>Isi ringkasan berita kedua di sini.</p></div>
     <div class="slide"><span class="tag">Kegiatan Siswa</span><h3>Gerakan Literasi Pagi Menghidupkan Budaya Baca</h3><p>Isi ringkasan berita ketiga di sini.</p></div>
-        <div class="slide"><span class="tag">Sejarah</span><h3>Tiga Sosok Mengguncang Kekuatan Kekaisaran Suki</h3><p>Sejarah Kekaisaran, 3 Orang Pengusir Suki</p></div>
+    <div class="slide"><span class="tag">Sejarah</span><h3>Tiga Sosok Mengguncang Kekuatan Kekaisaran Suki</h3><p>Sejarah Kekaisaran, 3 Orang Pengusir Suki</p></div>
     <div class="titik" id="titik"></div>
   </div>
-<div class="judul"><div><h2>Berita Terbaru</h2><p>Berita terbaru yang bisa digeser.</p></div><button class="btn-garis" onclick="location.href='semua-berita.html'">Lihat semua berita</button></div>
+
+  <div class="judul"><div><h2>Berita Terbaru</h2><p>Berita terbaru yang bisa digeser.</p></div><a class="btn-garis" href="semua-berita.html" style="text-decoration:none">Lihat semua berita</a></div>
   <div class="geser">
     <button class="panah kiri" data-geser="-1" aria-label="Geser kiri">‹</button>
     <div class="baris" id="berita"></div>
     <button class="panah kanan" data-geser="1" aria-label="Geser kanan">›</button>
   </div>
+
   <button class="banner" data-panel="ppdb">
     <b>PENERIMAAN<br><em>PESERTA DIDIK BARU</em></b>
     <p>Tahun ajaran 2025/2026. Klik untuk lihat info pendaftaran.</p>
@@ -150,8 +151,8 @@ dialog::backdrop{background:#0a1a3acc}
     <h2>Layanan Cepat</h2>
     <p>Akses halaman penting website sekolah dengan lebih cepat.</p>
     <div class="grid">
-      <button data-panel="spmb" onclick="location.href='spmb.html'">SPMB</button>
-      <button data-panel="dapodik" onclick="location.href='spmb.html'">Dapodik</button>
+      <button onclick="location.href='spmb.html'">SPMB</button>
+      <button data-panel="dapodik">Dapodik</button>
       <button data-panel="emis">EMIS</button>
       <button data-panel="rapor">Rapor Digital</button>
       <button data-panel="snpmb">Portal SNPMB</button>
@@ -192,26 +193,14 @@ dialog::backdrop{background:#0a1a3acc}
   <div id="modal-isi"></div>
 </dialog>
 
-<!--
-  ==========================================================
-  TEMPAT HTML KAMU
-  Setiap tombol di atas punya "data-panel" yang namanya sama
-  dengan id di bawah ini (diawali "panel-").
-  Contoh: tombol data-panel="spmb"  ->  <div id="panel-spmb">
-  Hapus tulisan "Isi HTML ... di sini" lalu ganti dengan HTML kamu.
-  Mau tambah tombol baru? Buat tombol dengan data-panel="namabaru",
-  lalu buat <div id="panel-namabaru" data-judul="Judul Jendela">.
-  ==========================================================
--->
+<!-- Isi jendela pop-up: ganti tulisan di dalam panel sesuai kebutuhan -->
 <div id="panels">
   <div id="panel-beranda" data-judul="Beranda"><p class="kosong">Isi HTML Beranda di sini.</p></div>
   <div id="panel-profil" data-judul="Profil Sekolah"><p class="kosong">Isi HTML Profil Sekolah di sini.</p></div>
   <div id="panel-berita" data-judul="Berita"><p class="kosong">Isi HTML Berita di sini.</p></div>
   <div id="panel-galeri" data-judul="Galeri"><p class="kosong">Isi HTML Galeri di sini.</p></div>
   <div id="panel-kontak" data-judul="Kontak"><p class="kosong">Isi HTML Kontak di sini.</p></div>
-<button class="btn-garis" onclick="location.href='semua-berita.html'">Lihat semua berita</button>
   <div id="panel-ppdb" data-judul="Info PPDB"><p class="kosong">Isi HTML info pendaftaran di sini.</p></div>
-  <div id="panel-spmb" data-judul="SPMB"><p class="kosong">Isi HTML SPMB di sini.</p></div>
   <div id="panel-dapodik" data-judul="Dapodik"><p class="kosong">Isi HTML Dapodik di sini.</p></div>
   <div id="panel-emis" data-judul="EMIS"><p class="kosong">Isi HTML EMIS di sini.</p></div>
   <div id="panel-rapor" data-judul="Rapor Digital"><p class="kosong">Isi HTML Rapor Digital di sini.</p></div>
@@ -226,8 +215,7 @@ dialog::backdrop{background:#0a1a3acc}
 </div>
 
 <script>
-  // ===== UBAH DI SINI (ini variabel, seperti yang kita pelajari) =====
-
+  // ===== UBAH DI SINI =====
   const namaSekolah = "SMA NEGERI NGAWI SELATAN";
   const dataBerita = [
     ["Kegiatan Siswa","Gerakan Literasi Pagi Menghidupkan Budaya Baca","20 Mei 2026"],
@@ -235,7 +223,7 @@ dialog::backdrop{background:#0a1a3acc}
     ["Kegiatan Siswa","Pameran Karya Siswa Merangkum Belajar Satu Semester","16 Mei 2026"],
     ["Layanan Sekolah","Ruang Perpustakaan Jadi Titik Temu Belajar","14 Mei 2026"],
     ["Berita Sekolah","Workshop Guru Membahas Asesmen yang Lebih Informatif","12 Mei 2026"],
-     ["Sejarah","3 Kaisar Ngawi Behasil Pukul Mundur Prajurit Suki","20 Desember 2026"],
+    ["Sejarah","3 Kaisar Ngawi Berhasil Pukul Mundur Prajurit Suki","20 Desember 2026"]
   ];
   const dataSarana = [
     ["Ruang Kelas","Ruang Kelas","0 Ruang"],
@@ -244,28 +232,25 @@ dialog::backdrop{background:#0a1a3acc}
   ];
   const dataGuru = [["Nama Guru 1","Guru Mata Pelajaran"],["Nama Guru 2","Guru Mata Pelajaran"],["Nama Guru 3","Guru Mata Pelajaran"]];
   const dataSiswa = [["Nama Siswa 1","Siswa"],["Nama Siswa 2","Siswa"],["Nama Siswa 3","Siswa"]];
-  // ====================================================================
+  // ========================
 
   const $ = (s) => document.querySelector(s);
 
-  // Nama sekolah
   document.title = namaSekolah;
   $("#nama-sekolah").textContent = namaSekolah;
   $(".nama-sekolah-foot").textContent = namaSekolah;
-  
-  // Kartu berita dan sarana
+
   $("#berita").innerHTML = dataBerita.map(([tag,judul,tgl]) =>
     `<button class="kartu" data-panel="berita"><div class="foto"></div><span class="tag">${tag}</span><h3>${judul}</h3><small>${tgl}</small></button>`).join("");
   $("#sarana").innerHTML = dataSarana.map(([tag,judul,jumlah]) =>
     `<button class="kartu" data-panel="sarana"><div class="foto"></div><span class="tag">${tag}</span><h3>${judul}</h3><small>${jumlah}</small></button>`).join("");
 
-  // Daftar guru dan siswa
   const orang = (arr) => arr.map(([nama,peran]) =>
     `<div><div class="avatar">${nama.charAt(0)}</div>${nama}<small>${peran}</small></div>`).join("");
   $("#guru").innerHTML = orang(dataGuru);
   $("#siswa").innerHTML = orang(dataSiswa);
 
-  // Menu hamburger
+  // Menu
   $("#btn-menu").onclick = () => {
     const buka = $("#menu").classList.toggle("buka");
     $("#btn-menu").setAttribute("aria-expanded", buka);
@@ -284,13 +269,13 @@ dialog::backdrop{background:#0a1a3acc}
   $("#titik").onclick = (e) => { if (e.target.dataset.i) { tampil(+e.target.dataset.i); mulai(); } };
   tampil(0); mulai();
 
-  // Tombol panah geser
+  // Panah geser
   document.addEventListener("click", (e) => {
     const p = e.target.closest("[data-geser]");
     if (p) p.parentElement.querySelector(".baris").scrollBy({ left: 300 * p.dataset.geser, behavior: "smooth" });
   });
 
-  // Semua tombol data-panel membuka jendela berisi panel-nya
+  // Jendela pop-up
   const modal = $("#modal");
   document.addEventListener("click", (e) => {
     const t = e.target.closest("[data-panel]");
